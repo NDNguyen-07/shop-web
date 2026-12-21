@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - LÉGANT</title>
+    <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="Home.html" class="logo">LÉGANT</a>
+        <nav class="nav-links">
+            <a href="Home.html">Trang Chủ</a>
+            <a href="Bosuutap.html">Bộ Sưu Tập</a>
+            <a href="Donu.html">Đồ Nữ</a>
+            <a href="Donam.html">Đồ Nam</a>
+            <a href="Lienhe.html" class="active">Liên Hệ</a>
+        </nav>
+        <div class="nav-icons"></div>
+    </header>
+
+    <section class="page-header">
+        <div class="breadcrumb">Trang Chủ / Liên Hệ</div>
+        <h1>Liên Hệ Với Chúng Tôi</h1>
+        <p>Gửi thông tin cho LÉGANT để được hỗ trợ và tư vấn chi tiết.</p>
+    </section>
+
+    <main class="contact-container">
+        <!-- PHÓNG RỘNG 2 BÊN -->
+        <div class="contact-wide-layout">
+            
+            <!-- THÔNG TIN SHOP BÊN TRÁI -->
+            <div class="contact-info-panel">
+                <h2>Thông Tin Cửa Hàng</h2>
+                
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>Địa Chỉ Cửa Hàng</h4>
+                        <p>123 Đường Trần Phú, Quận Hải Châu, Đà Nẵng</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h4>Hotline Tư Vấn</h4>
+                        <p>0900 000 000 - (0236) 3888 999</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h4>Email Hỗ Trợ</h4>
+                        <p>hello@legant.vn - cskh@legant.vn</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">⏰</div>
+                    <div class="info-text">
+                        <h4>Giờ Mở Cửa</h4>
+                        <p>Thứ 2 - Chủ Nhật: 08:30 - 21:30</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FORM BÊN PHẢI -->
+            <div class="contact-form-panel">
+                <h2>Gửi Tin Nhắn Phản Hồi</h2>
+                <form onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã gửi phản hồi!'); this.reset();">
+                    <div class="form-group">
+                        <label>Họ và tên</label>
+                        <input type="text" placeholder="Nguyễn Văn A" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Địa chỉ Email</label>
+                        <input type="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại</label>
+                        <input type="tel" placeholder="0900 000 000" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Nội dung cần hỗ trợ</label>
+                        <textarea rows="4" placeholder="Nhập thắc mắc hoặc yêu cầu tư vấn..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-shop btn-block">GỬI YÊU CẦU</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LÉGANT Fashion. All rights reserved.</p>
+    </footer>
+
+    <script src="App.js"></script>
+</body>
+</html>
